@@ -1,0 +1,8 @@
+{
+  "name": "EV Infra Map India - National EV Infrastructure Intelligence Platform",
+  "description": "Comprehensive national EV charging infrastructure intelligence, interactive map, VAHAN registration analytics, gap analysis, and capacity forecasting for India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
